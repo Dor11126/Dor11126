@@ -1,28 +1,28 @@
 <h1 align="center">Hi, I'm Dor 👋 welcome to my Github !</h1>
 
 <p align="center">
-  CS B.Sc. student (HIT, Expected Dec 2025).<br/>
+  🎓 CS B.Sc. Graduate (HIT) | Software & R&D Developer<br/>
 </p>
 
 <!-- GIF on the right -->
-<img align="right" src="https://camo.githubusercontent.com/5119ee303e5e49cdf23def653b737bede0da49a859a34714d62d9ab518afbbb2/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313136323037372f73637265656e73686f74732f333834383931342f70726f6772616d6d65722e676966" width="300" alt="coding gif"/>
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="300" alt="coding gif"/>
 
 ---
 
 ### 👨‍💻 About me
 
-- 🎓 CS B.Sc. student at HIT (<b>expected Dec 2025</b>)
-- 🧩 I'm Dependable, Curious and people-oriented;  
-- 🧠 I enjoy learning by building small projects and experimenting  
-- 🔎 Actively seeking an entry-level role in a CS-related field (Software, Data, DevOps, QA Automation)
-
+- 🎓 **CS B.Sc. Graduate** from HIT (Holon Institute of Technology).
+- 🚀 Participant in the **'Tofsim Kivun'** exclusive career development and industry mentorship program.
+- 🧩 Detail-oriented and curious; I enjoy solving complex problems and building robust software and full-stack applications.
+- 🤖 Embracing the future of coding by integrating **Agentic AI tools** (Cursor, Claude Code, Local LLMs) into my daily development workflow.
+- 🔎 Actively seeking Software Development, R&D, and Cybersecurity roles.
 
 ### 🛠 Tech & Tools
 
 - **Languages:** C, C++, Python, Java, JavaScript, TypeScript, SQL  
-- **Web & DB:** HTML, CSS, React, MongoDB, MySQL, SQL Server, SQLite, IndexedDB  
-- **Tools:** Git, basic Linux CLI, Bash  
-- **Concepts:** OOP, Data Structures & Algorithms, Design Patterns, ML
+- **Web & DB:** HTML, CSS, React, Node.js, MongoDB, MySQL, SQLite, IndexedDB  
+- **DevOps & AI:** Git, Docker, Jenkins, Linux CLI, Bash, Cursor, Claude Code, Ollama  
+- **Concepts:** OOP, Data Structures & Algorithms, Design Patterns, REST APIs, CI/CD, ML
 
 ---
 
@@ -41,16 +41,17 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
 </p>
 
 ---
 
 ### 📌 Some things I worked on
 
-- **Backend – Cost Manager API:** REST API for expenses & monthly reports with validation, caching, logging and tests  
-- **Frontend – Cost Manager Web:** Offline-first web app with IndexedDB, export/import and charts  
-- **DevOps – CI/CD Pipeline:** Build & deploy pipeline with headless smoke tests, performance tests and uptime checks  
-- **IoT – Smart AC Control:** Simple MQTT-based smart control with hysteresis logic, alerts and logging  
+- 🧮 **Cost Manager (Full-Stack):** REST API (Node/Express/MongoDB) with cached monthly reports and a React/TypeScript offline-first web interface using IndexedDB.
+- ⚙️ **CI/CD Pipeline (DevOps):** Jenkins-based build & deploy pipeline with headless smoke tests, performance tests, and uptime checks.
+- 🌡️ **Smart AC Control (IoT / Python):** Simple MQTT-based smart control with hysteresis logic, alerts, and SQLite logging.
+- 🚨 **Real-Time Alert System (Frontend / Security):** Responsive web app using React and the Israeli Home Front Command API for low-latency early warnings and town-based registration.
 
 > Check out my repositories for more details 🙂
 
